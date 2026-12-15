@@ -22,3 +22,4 @@ powsybl-ws:
       enable: false
     authorization-system:
       enable: true
+      directory-server-base-uri: ${gridsuite.services.directory-server.base-uri}
